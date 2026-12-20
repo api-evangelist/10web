@@ -110,6 +110,9 @@ artifacts:
   heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/10web-integration-edges.yml:
     method: searched
     evidence: declared in the artifact
@@ -120,6 +123,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -188,6 +194,9 @@ artifacts:
   kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/10web-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -246,14 +255,53 @@ artifacts:
   overlays/10web-account-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/10web-account-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/10web-backup-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/10web-builder-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/10web-cache-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/10web-certificate-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/10web-domain-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/10web-openapi-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/10web-php-management-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/10web-section-based-ai-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/10web-sub-domain-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/10web-vibe-coding-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/10web-vibe-coding-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/10web-website-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/10web-wp-autologin-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/10web-zone-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/10web-zone-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   patterns/10web-patterns.yml:
     method: derived
